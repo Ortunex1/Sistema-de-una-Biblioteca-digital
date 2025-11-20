@@ -1,0 +1,57 @@
+{% extends 'baseadm.html' %}
+
+{% block title %}Eliminar Libros | ADMINISTRADOR{% endblock %}
+
+{% block content %}
+<h1>Eliminar Libros</h1>
+<p>En esta sección puedes eliminar libros registrados en la biblioteca.</p>
+
+<!-- Tabla para mostrar libros -->
+<table class="table table-dark table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Categoría</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for libro in libros %}
+        <tr>
+            <td>{{ libro['id_libro'] }}</td>
+            <td>{{ libro['titulo'] }}</td>
+            <td>{{ libro['autor'] }}</td>
+            <td>{{ libro['categoria'] }}</td>
+            <td>
+                <!-- Formulario para eliminar libro -->
+                <form action="{{ url_for('administrador.eliminar_libro') }}" method="POST" style="display:inline;">
+                    <input type="hidden" name="id_libro" value="{{ libro['id_libro'] }}">
+                    <button type="submit" class="btn btn-danger btn-sm">
+                        Eliminar
+                    </button>
+                </form>
+            </td>
+        </tr>
+        {% else %}
+        <tr>
+            <td colspan="5" class="text-center">No hay libros registrados actualmente.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<!-- Mensajes flash -->
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="alert mt-3">
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category }}">
+            {{ message }}
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+{% endwith %}
+{% endblock %}

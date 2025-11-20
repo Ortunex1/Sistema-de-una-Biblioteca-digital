@@ -1,0 +1,444 @@
+/* Estilo para la barra de navegación */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+}
+
+/* Estilo global del HTML y body */
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    background-color: #323232;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    margin-top: 120px; /* Ajustado para acercar el contenido al navbar */
+}
+
+/* Estilo para encabezados */
+h1, h2, h3 {
+    color: #ffffff;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 40px;
+    line-height: 38px;
+    padding-bottom: 20px;
+    opacity: .9;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p{
+    font-size: 20px;
+}
+
+
+/* Estilo para el slider (Swiper) */
+.swiper {
+    width: 100%;
+    padding: 100px 0 50px 0; /* Reduce el padding superior */
+}
+
+.swiper-slide {
+    width: 300px;
+    height: 500px;
+    background-color: #323232;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    text-align: center;
+}
+
+/* Estilo para íconos */
+.icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.icons i {
+    font-size: 20px;
+    color: #ffb900;
+}
+
+.icons img {
+    width: 120px;
+}
+
+/* Estilo para contenido de productos */
+.product-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-txt {
+    flex-basis: 50%;
+    text-align: left;
+}
+
+.product-txt span {
+    font-size: 25px;
+    color: #ffb900;
+    font-weight: bold;
+}
+
+.product-txt h3 {
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.product-txt p {
+    font-size: 14px;
+    color: #c4c4c4;
+}
+
+.product-img {
+    flex-basis: 50%;
+    text-align: right;
+}
+
+.product-img img {
+    width: 120px;
+}
+
+/* Botones */
+.btn-1 {
+    display: inline-block;
+    padding: 13px 55px;
+    border: 1px solid #ffb900;
+    border-radius: 25px;
+    color: #ffb900;
+    text-decoration: none;
+    margin-top: 50px;
+}
+
+/* Estilo para tarjetas */
+.card {
+    background-color: #444444;
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    height: 100%; /* Hace que todas las tarjetas tengan la misma altura */
+    display: flex;
+    flex-direction: column; /* Organiza el contenido de la tarjeta en columna */
+    justify-content: space-between;
+}
+
+.card-title {
+    font-size: 1rem;
+    color: #ffb900;
+    margin-bottom: 8px;
+}
+
+.card-autor,
+.card-categoria,
+.card-descripcion,
+.card-fecha {
+    font-size: 0.8rem;
+    color: #c4c4c4;
+}
+.book-image {
+    height: 300px; /* Altura fija para las imágenes */
+    object-fit: cover; /* Asegura que las imágenes mantengan su proporción */
+    border-radius: 8px;
+    margin-bottom: 10px; /* Espaciado inferior para separar la imagen del contenido */
+}
+
+/* Espaciado entre tarjetas */
+.row .col-6 {
+    margin-bottom: 20px;
+}
+
+/* Estilo para la barra de búsqueda */
+.navbar .form-control {
+    background-color: #444444;
+    color: #ffffff;
+    border: 1px solid #ffb900;
+}
+
+.navbar .form-control::placeholder {
+    color: #c4c4c4;
+}
+
+/* Dropdowns (categorías en el menú) */
+.dropdown-menu {
+    background-color: #444444;
+    color: #ffffff;
+}
+
+.dropdown-item {
+    color: #ffffff;
+}
+
+.dropdown-item:hover {
+    background-color: #ffb900;
+    color: #323232;
+}
+
+/* Estilo específico para la sección del carrusel */
+.secction_1 {
+    margin: 0;
+    padding: 10px 0; /* Ajusta el relleno para acercar la sección al navbar */
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    height: auto;
+    width: 100%;
+    align-items: center;
+    background: rgb(49, 49, 49);
+}
+
+h4, h2, small, a {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.carousel {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.carousel h2 {
+    font-size: 40px;
+    line-height: 38px;
+    padding-bottom: 20px;
+    opacity: .9;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+}
+
+.carrusel-list {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    height: 304px;
+    padding: 10px 0;
+    margin: 0 auto;
+    max-width: 90vw;
+    overflow: hidden;
+}
+
+.carrusel-track {
+    position: relative;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    transition: .5s ease-in-out;
+}
+
+.carrusel {
+    position: relative;
+    width: 210px;
+    padding: 0 18px;
+    float: left;
+    box-sizing: border-box;
+    display: flex;
+    height: 100%;
+}
+
+.carrusel h4 {
+    position: absolute;
+    z-index: 1;
+    font-size: 22px;
+    line-height: 23px;
+    color: #ffffff;
+    padding: 15px;
+}
+
+.carrusel h4 small {
+    font-size: 15px;
+    display: block;
+}
+
+.carousel a img {
+    object-fit: cover;
+    height: 300px;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.5);
+    transition: .3s ease-in-out;
+}
+
+@media(min-width:768px) {
+    .carousel {
+        margin: 0 60px;
+    }
+
+    .carrusel {
+        width: 275px;
+    }
+
+    .carrusel a img {
+        width: 250px;
+    }
+}
+
+.carrusel-arrow {
+    border-radius: 30px;
+    background-color: #ffffff;
+    position: absolute;
+    z-index: 4;
+    width: 48px;
+    height: 48px;
+    text-align: center;
+    border: 0;
+    cursor: pointer;
+}
+
+.carrusel-arrow:focus {
+    outline: 0;
+}
+
+.carrusel-arrow svg {
+    width: 12px;
+    height: 100%;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.carrusel-prev {
+    left: 0px;
+}
+
+.carrusel-next {
+    right: 0px;
+}
+
+
+/* style libro */
+
+.container_2 {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.card_2 {
+    display: flex;
+    background-color: #1E293B;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    padding: 20px;
+    gap: 15px;
+    color: #fff;
+}
+
+.cover {
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    border-right: 2px solid #334155;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.author {
+    font-size: 18px;
+    color: #94A3B8;
+    margin: 0 0 10px;
+}
+
+.year-pages {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #CBD5E1;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 10px 0;
+    color: #E2E8F0;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.button {
+    text-decoration: none;
+    color: #fff;
+    background-color: #2563EB;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #1E40AF;
+}
+
+#pdf-container {
+    background-color: #1E293B;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+#pdf-viewer {
+    width: 100%;
+    height: 600px;
+    border: none;
+}
+
+#pdf-container .button {
+    margin-top: 10px;
+    background-color: #DC2626; /* Rojo para el botón de cerrar */
+}
+
+#pdf-container .button:hover {
+    background-color: #B91C1C;
+}
